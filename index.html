@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotshot Roadside</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Hotshot Roadside</a></li>
+                <li class="hideOnMobile"><a href="index.html">Home</a></li>
+                <li class="hideOnMobile"><a href="Services.html">Services</a></li>
+                <li class="hideOnMobile"><a href="Contact Us.html">Contact Us</a></li>
+                <li class="menu-button" onclick=showSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="#1f1f1f"><path d="M3,18V16H21v2H3Zm0-5V11H21v2H3ZM3,8V6H21V8H3Z"/></svg>menu</a></li>
+            </ul>
+            <ul class="sidebar">
+                <li onclick=hideSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="#1f1f1f"><path d="M6.4,19L5,17.6L10.6,12L5,6.4L6.4,5L12,10.6L17.6,5L19,6.4L13.4,12L19,17.6L17.6,19L12,13.4L6.4,19Z"/></svg></a></li>
+                <li onclick=hideSidebar()><a href="index.html">Home</a></li>
+                <li onclick=hideSidebar()><a href="Services.html">Services</a></li>
+                <li onclick=hideSidebar()><a href="Contact Us.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <script>
+        function showSidebar(){
+            const sidebar = document.querySelector('.sidebar')
+            sidebar.style.display = 'flex'
+        }
+        function hideSidebar(){
+            const sidebar = document.querySelector('.sidebar')
+            sidebar.style.display = 'none'
+        }
+    </script>
+    
+
+    <div class="banner-area"></div>
+
+    <div class="content-area">
+        <div class="wrapper">
+            <h2> Welcome To Hotshot Roadside</h2>
+            <p>Located in Johnson County, Texas, our auto mechanic business is dedicated to keeping you and your vehicle safely on the road. We take pride in providing dependable, honest, and affordable automotive repair and maintenance services for individuals and businesses throughout Johnson County and the surrounding communities. Whether you need routine maintenance, engine diagnostics, brake repairs, oil changes, or more extensive mechanical work, our goal is to deliver quality workmanship and exceptional customer service every time. We also offer dependable roadside assistance to help get you back on the road when unexpected vehicle trouble happens, providing added peace of mind when you need it most. We believe in treating every customer like family by offering honest recommendations, fair pricing, and reliable repairs you can count on. From everyday vehicle maintenance to unexpected automotive problems, we're here to make your auto repair experience as convenient, stress-free, and trustworthy as possible. Your vehicle deserves quality care, and our customers deserve service they can trust!</p>
+            <br>
+            <p>Visit Our Shop! 10901 FM1902, Crowly, TX 76036 </p> <a class="Contact" href="Contact Us.html">Contact Us</a>
+        </div>
+
+         <footer>
+            web development by Kobe Bloomfield
+        </footer>
+
+    </div>
+
+   
+
+</body>
+</html>
